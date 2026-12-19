@@ -112,7 +112,7 @@ The result is sorted with `ORDER BY event_id ASC`.
 
 ---
 
-### Query 3: WHERE — Available Tech Events
+### Query 3: WHERE & ORDER BY — Available Tech Events
 Requirement:  
 Find events in the `tech` category that have at least one available seat and start on or after 1 February 2027 at 09:00 in Dhaka (`2027-02-01 09:00:00+06`). Use this fixed cutoff even if you run the query on another day. Return the event ID, title, available seats, and price. Sort by start time, then event ID, both ascending.
 
@@ -123,7 +123,7 @@ The result is sorted by `e.date ASC`, then `e.id ASC`.
 
 ---
 
-### Query 4: GROUP BY and HAVING — Ticket Sales and Revenue
+### Query 4: WHERE, COUNT, SUM, GROUP BY and HAVING — Ticket Sales and Revenue
 Requirement:  
 Report only events with more than two confirmed bookings. For each qualifying event, show its ID, title, number of confirmed bookings, total tickets sold, and revenue from confirmed bookings. Keep events with the same title separate. Show the highest revenue first. If two events have the same revenue, show the smaller event ID first.
 
