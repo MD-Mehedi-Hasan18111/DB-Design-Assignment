@@ -144,7 +144,14 @@ The result is ordered by `revenue DESC`, then `e.id ASC` to break ties by smalle
 ---
 
 ## Viva Video
-Video still left to do....
+1. **Primary keys.** What is a primary key? What properties must it have, and why do they matter when identifying a row?  
+   [Video Link](https://drive.google.com/file/d/1kld0zTgSyt9lAQ-tunrnqCsrGBGPir9I/view?usp=drive_link)
+2. **Foreign keys.** What is a foreign key? How does it help maintain valid relationships between tables?  
+   [Video Link](https://drive.google.com/file/d/1LfS12qzHwptElgZoi-usisLh3hLitMeA/view?usp=drive_link)
+3. **Filtering.** How do `WHERE` and `HAVING` differ? Explain what each clause filters and when it applies in a grouped query.  
+   [Video Link](https://drive.google.com/file/d/1MiGtX4L5-96N9IsMraRsFhM2fx5TP0-g/view?usp=drive_link)
+4. **Joins.** How do `INNER JOIN` and `LEFT JOIN` differ? Explain what each returns when a row in the left table has no match in the right table.  
+   [Video Link](https://drive.google.com/file/d/1tRDuwK_ZulPsfWMw2oKZeWNkKJaBX8Wr/view?usp=drive_link)
 
 ---
 
